@@ -4,11 +4,17 @@ Welcome to the SlidingPuzzle wiki!
 
 aasdsadsd
 ----
+
+[qwew](https://github.com/B10215029/SlidingPuzzle/blob/master/mainwindow.cpp#L13)
+
+[dfasfd](/blob/master/mainwindow.cpp#L13)
 1. 
 1. > 
 ***
-``````
+
 ***
+
+
 
 ```
 13213
